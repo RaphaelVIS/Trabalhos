@@ -63,6 +63,7 @@ const dados = {
     "Meio Ambiente",
     "Transporte",
     "Moradia",
+    "Quiz",
   ],
   datasets: [
     {
