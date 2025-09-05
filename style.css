@@ -1,0 +1,361 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fa;
+  color: #333;
+  display: flex;
+  transition: background 0.5s, color 0.5s;
+}
+header {
+  background: #004080;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+header button {
+  background: #ffcc00;
+  color: #003366;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  float: right;
+  margin-top: -35px;
+  transition: 0.3s;
+}
+header button:hover {
+  background: #fff;
+  color: #004080;
+  transform: scale(1.05);
+}
+aside {
+  width: 220px;
+  background: #003366;
+  color: white;
+  padding: 20px;
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  top: 0;
+  overflow-y: auto;
+  transition: background 0.5s;
+  animation: slideIn 0.8s ease;
+}
+aside h2 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  text-align: center;
+  border-bottom: 2px solid #ffcc00;
+  padding-bottom: 10px;
+}
+aside ul {
+  list-style: none;
+}
+aside ul li {
+  margin: 12px 0;
+}
+aside ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  display: block;
+  padding: 8px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+aside ul li a:hover {
+  background: #ffcc00;
+  color: #003366;
+  transform: translateX(5px);
+}
+main {
+  margin-left: 240px;
+  flex: 1;
+  transition: background 0.5s, color 0.5s;
+}
+.search-box {
+  text-align: center;
+  margin: 20px;
+}
+.search-box input {
+  width: 80%;
+  max-width: 400px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  transition: 0.3s;
+}
+.search-box input:focus {
+  border-color: #004080;
+  box-shadow: 0 0 8px rgba(0, 64, 128, 0.3);
+  outline: none;
+}
+.filters {
+  text-align: center;
+  margin: 20px 0;
+  animation: fadeIn 1s ease;
+}
+.filters button {
+  background: #004080;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.filters button:hover {
+  background: #ffcc00;
+  color: #004080;
+  transform: scale(1.05);
+}
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 0.8s ease forwards;
+}
+.card:nth-child(1) {
+  animation-delay: 0.2s;
+}
+.card:nth-child(2) {
+  animation-delay: 0.4s;
+}
+.card:nth-child(3) {
+  animation-delay: 0.6s;
+}
+.card:nth-child(4) {
+  animation-delay: 0.8s;
+}
+.card:nth-child(5) {
+  animation-delay: 1s;
+}
+.card:nth-child(6) {
+  animation-delay: 1.2s;
+}
+.card:nth-child(7) {
+  animation-delay: 1.4s;
+}
+.card:nth-child(8) {
+  animation-delay: 1.6s;
+}
+.card:nth-child(9) {
+  animation-delay: 1.8s;
+}
+.card:nth-child(10) {
+  animation-delay: 2s;
+}
+.card h2 {
+  margin-bottom: 10px;
+  color: #004080;
+}
+.problema {
+  font-weight: bold;
+  color: #b30000;
+  background: #ffe6e6;
+  padding: 8px;
+  border-radius: 8px;
+  margin: 5px 0;
+  transition: 0.3s;
+}
+.solucao {
+  font-weight: bold;
+  color: #006600;
+  background: #e6ffe6;
+  padding: 8px;
+  border-radius: 8px;
+  margin: 5px 0;
+  transition: 0.3s;
+}
+.problema:hover,
+.solucao:hover {
+  transform: scale(1.02);
+}
+.grafico {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 1.5s ease;
+}
+footer {
+  background: #004080;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+  animation: fadeIn 2.5s ease;
+}
+body.dark {
+  background: #1c1c1c;
+  color: #ddd;
+}
+body.dark header {
+  background: #222;
+}
+body.dark aside {
+  background: #111;
+}
+body.dark .card {
+  background: #2b2b2b;
+  color: #eee;
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.1);
+}
+body.dark .problema {
+  background: #4d0000;
+  color: #ff9999;
+}
+body.dark .solucao {
+  background: #003300;
+  color: #99ff99;
+}
+body.dark .grafico {
+  background: #2b2b2b;
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.1);
+}
+body.dark footer {
+  background: #222;
+}
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes slideIn {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+@media (max-width: 768px) {
+  aside {
+    display: none;
+  }
+  main {
+    margin-left: 0;
+  }
+  .search-box input {
+    width: 95%;
+  }
+}
+/* Container estilizado para o quiz */
+.quiz-container {
+  max-width: 900px; /* largura máxima */
+  margin: 0 auto 50px auto; /* centralizar e dar espaço */
+  padding: 20px;
+  background: var(--fundo-claro, #fff); /* usa seu tema */
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsividade para celular */
+.quiz-container iframe {
+  width: 100%;
+  border-radius: 10px;
+}
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f8;
+  margin: 0;
+  padding: 0;
+}
+
+.card {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.quiz {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  display: none;
+}
+
+.quiz h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.quiz button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  background: #004080;
+  color: white;
+}
+
+#resultado {
+  margin-top: 20px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Ajustes do modo escuro para o Quiz */
+body.dark .quiz {
+  background: #2b2b2b;
+  color: #eee;
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.1);
+}
+
+body.dark .quiz button {
+  background: #ffcc00;
+  color: #003366;
+}
+
+body.dark .quiz button:hover {
+  background: #fff;
+  color: #004080;
+}
+
+body.dark #resultado {
+  color: #ddd;
+}

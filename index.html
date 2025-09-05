@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Problemas Sociais do Brasil e Soluções</title>
+
+    <!-- Biblioteca Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- 🔗 Ligação com o CSS externo -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <aside>
+      <h2>📌 Tópicos</h2>
+      <ul>
+        <li><a href="#p1">1. Desigualdade</a></li>
+        <li><a href="#p2">2. Educação</a></li>
+        <li><a href="#p3">3. Violência</a></li>
+        <li><a href="#p4">4. Corrupção</a></li>
+        <li><a href="#p5">5. Desemprego</a></li>
+        <li><a href="#p6">6. Saúde</a></li>
+        <li><a href="#p7">7. Fome</a></li>
+        <li><a href="#p8">8. Meio Ambiente</a></li>
+        <li><a href="#p9">9. Transporte</a></li>
+        <li><a href="#p10">10. Moradia</a></li>
+        <li><a href="#p11">11. Quiz</a></li>
+      </ul>
+    </aside>
+    <main>
+      <header>
+        <h1>10 Problemas Sociais do Brasil</h1>
+        <button onclick="toggleDarkMode()">🌙 Modo Escuro</button>
+      </header>
+
+      <div class="search-box">
+        <input
+          type="text"
+          id="search"
+          placeholder="🔎 Pesquisar problema, solução ou Quiz..."
+          onkeyup="pesquisar()"
+        />
+      </div>
+
+      <div class="filters">
+        <button onclick="mostrarTudo()">Mostrar Tudo</button>
+        <button onclick="mostrarProblemas()">Mostrar só Problemas</button>
+        <button onclick="mostrarSolucoes()">Mostrar só Soluções</button>
+      </div>
+
+      <div class="container">
+        <div class="card" id="p1">
+          <h2>1. Desigualdade Social e Econômica</h2>
+          <p class="problema">
+            ⚠️ Problema: Grande disparidade entre ricos e pobres.
+          </p>
+          <p class="solucao">
+            ✅ Solução: Inclusão social, reforma tributária progressiva e
+            programas de capacitação.
+          </p>
+        </div>
+        <div class="card" id="p2">
+          <h2>2. Educação de Baixa Qualidade</h2>
+          <p class="problema">
+            ⚠️ Problema: Estrutura precária nas escolas e evasão escolar.
+          </p>
+          <p class="solucao">
+            ✅ Solução: Melhorar salários de professores, investir em tecnologia
+            e ampliar ensino técnico.
+          </p>
+        </div>
+        <div class="card" id="p3">
+          <h2>3. Violência e Criminalidade</h2>
+          <p class="problema">
+            ⚠️ Problema: Altas taxas de homicídios e insegurança urbana.
+          </p>
+          <p class="solucao">
+            ✅ Solução: Reformar sistema prisional, policiamento comunitário e
+            gerar empregos.
+          </p>
+        </div>
+        <div class="card" id="p4">
+          <h2>4. Corrupção</h2>
+          <p class="problema">
+            ⚠️ Problema: Desvio de recursos públicos e falta de transparência.
+          </p>
+          <p class="solucao">
+            ✅ Solução: Fortalecer fiscalização, digitalizar gastos e incentivar
+            participação popular.
+          </p>
+        </div>
+        <div class="card" id="p5">
+          <h2>5. Desemprego e Informalidade</h2>
+          <p class="problema">
+            ⚠️ Problema: Milhões de brasileiros em subempregos.
+          </p>
+          <p class="solucao">
+            ✅ Solução: Incentivar pequenas empresas, startups e qualificação
+            profissional.
+          </p>
+        </div>
+        <div class="card" id="p6">
+          <h2>6. Saúde Pública Precária</h2>
+          <p class="problema">
+            ⚠️ Problema: Hospitais superlotados e demora em atendimentos.
+          </p>
+          <p class="solucao">
+            ✅ Solução: Ampliar investimentos no SUS, valorizar profissionais e
+            expandir telemedicina.
+          </p>
+        </div>
+        <div class="card" id="p7">
+          <h2>7. Fome e Insegurança Alimentar</h2>
+          <p class="problema">
+            ⚠️ Problema: Milhões sem acesso a alimentação adequada.
+          </p>
+          <p class="solucao">
+            ✅ Solução: Programas de renda, apoiar agricultura familiar e
+            combater desperdício.
+          </p>
+        </div>
+        <div class="card" id="p8">
+          <h2>8. Desmatamento e Crise Ambiental</h2>
+          <p class="problema">
+            ⚠️ Problema: Destruição da Amazônia e poluição.
+          </p>
+          <p class="solucao">
+            ✅ Solução: Fiscalizar queimadas, incentivar energias renováveis e
+            economia verde.
+          </p>
+        </div>
+        <div class="card" id="p9">
+          <h2>9. Transporte Público Ineficiente</h2>
+          <p class="problema">⚠️ Problema: Ônibus lotados e tarifas altas.</p>
+          <p class="solucao">
+            ✅ Solução: Investir em metrôs, ônibus elétricos e integração entre
+            transportes.
+          </p>
+        </div>
+        <div class="card" id="p10">
+          <h2>10. Moradia Precária</h2>
+          <p class="problema">
+            ⚠️ Problema: Milhões em favelas sem saneamento.
+          </p>
+          <p class="solucao">
+            ✅ Solução: Urbanizar comunidades, ampliar habitação popular e
+            crédito acessível.
+          </p>
+        </div>
+        <div class="card" id="p11">
+          <h2>11. Quiz</h2>
+          <header style="text-align: center; margin-top: 30px">
+            <h1>🧠 Quiz: O que você aprendeu?</h1>
+            <button
+              onclick="mostrarQuiz()"
+              style="
+                padding: 10px 20px;
+                margin: 20px auto;
+                display: block;
+                font-size: 16px;
+              "
+            >
+              Iniciar Quiz
+            </button>
+          </header>
+
+          <!-- Container dos cards que serão escondidos ao mostrar o quiz -->
+          <div id="cards-container">
+            <div class="card">
+              <h2>Desigualdade Social</h2>
+              <p>Grande disparidade entre ricos e pobres no Brasil.</p>
+            </div>
+          </div>
+
+          <!-- Quiz (oculto inicialmente) -->
+          <div id="quiz" class="quiz">
+            <h2>📝 Quiz: O que você aprendeu?</h2>
+            <div id="quiz-container"></div>
+            <button onclick="verResultado()">Ver Resultado</button>
+            <p id="resultado"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gráfico interativo -->
+      <div class="grafico">
+        <h2 style="text-align: center; margin-bottom: 20px">
+          📊 Visualização dos Problemas Sociais
+        </h2>
+        <div style="text-align: center; margin-bottom: 20px">
+          <button onclick="alternarGrafico()">🍰 Pizza / 📊 Barras</button>
+        </div>
+        <canvas id="graficoInterativo"></canvas>
+      </div>
+
+      <footer>
+        <p>Desenvolvido como exemplo educativo • 2025</p>
+      </footer>
+    </main>
+
+    <!-- 🔗 Ligação com o JS externo -->
+    <script src="script.js"></script>
+  </body>
+</html>
